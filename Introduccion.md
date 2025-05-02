@@ -1,4 +1,8 @@
 Bienvenido a Workshop-5---Two-levels-controller---IoT-Ecosystem wiki!
+
+Juan David Gomez Calderon
+Sebastian Andres Guerra Rodriguez
+
 El propósito de este espacio es documentar, de forma clara y colaborativa, el diseño, la implementación y la validación de un prototipo de controlador de dos capas que supervisa la temperatura ambiental en tiempo real y actúa automáticamente cuando se superan umbrales críticos.
 
 # Objetivos del proyecto
