@@ -1,1 +1,1 @@
-asdasd
+[1] Lucca's Lab, “A beginner’s guide to ESP32 | Hardware & coding basics + Wi-Fi server demo” YouTube, 31 jul 2020. [Online]. Available: https://www.youtube.com/watch?v=UuxBfKA3U5M
